@@ -11,8 +11,8 @@
     "npm": ">= 1.1.x"
   },
   "dependencies": {
-    "express": "3.x",
-    "mongodb" : "1.2.9",
+    "express": "5.x",
+    "mongodb" : "3.1.13",
     "node-sass" : "0.2.6"
   }
 }
